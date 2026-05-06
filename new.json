@@ -1,0 +1,42 @@
+{
+  "info": {
+    "_postman_id": "ae7d7336-6c22-4994-946d-778da5f822c9",
+    "name": "New Collection",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "53487170",
+    "_collection_link": "https://go.postman.co/collection/53487170-ae7d7336-6c22-4994-946d-778da5f822c9?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "New Folder",
+      "item": [
+        {
+          "name": "New Request",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "https://www.google.com/?q=facebook",
+              "protocol": "https",
+              "host": [
+                "www",
+                "google",
+                "com"
+              ],
+              "path": [
+                ""
+              ],
+              "query": [
+                {
+                  "key": "q",
+                  "value": "facebook"
+                }
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    }
+  ]
+}
